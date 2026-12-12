@@ -7,18 +7,23 @@ This was my main Adventure game project. It followed a little Ant named scout as
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ##Codelumbia
 <img width="1899" height="1018" alt="image" src="https://github.com/user-attachments/assets/f436f2a0-1715-4607-a497-110df85bb32d" />
+Codelumbia was a class-built game where all members of the class pitched ideas and made a adventure game. 
+While this was a class game, I am still very proud of what I did with this project. This was my first big time coding in C#, and I was very proud. I have come along way this semester. 
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Adopt a Fish
 <img width="1093" height="608" alt="image" src="https://github.com/user-attachments/assets/96908a77-63c9-4213-91ee-bbac02aa4e49" />
+A fish game that has the player adopt and take care of fish. 
+This project was a struggle, I wish I had more time on this project. I would have loved to develop it more 
 
+## Wordle
+<img width="1103" height="626" alt="image" src="https://github.com/user-attachments/assets/c77fc3ec-45ef-4aea-ad09-cbce5590591b" />
+A Wordle like game I made in C#.
+This was very fun to do, and it was fairly simple. I wanted to make a wordle after Janell mentioned it. I am pleased with how it turned out 
 
-## Duck Game
-This is a iomage of the duck game I created! It turned out so cute. 
-<img width="661" height="312" alt="Screenshot 2025-12-07 141755" src="https://github.com/user-attachments/assets/8565dd18-6672-4332-a618-3adc4b7b5c4b" />
-The challange with this project was once again importing images. No duck image fix. So eventually I just made my own. I still would like to eventually figure out how to make it so its more of a memory game, than random guessing one. But that is a later task.
 
 ## Website WIP 
-THis my future website for my art portfolio I hope to make over the course of next semester. It is not yet completed But I am excited for where and how it evolves. 
-<img width="1904" height="920" alt="Screenshot 2025-12-07 143145" src="https://github.com/user-attachments/assets/10907f8a-c5df-431d-9ec1-3db40b0e99e8" />
-I am gonna hopefully make it interactive later on. I really want to make this portfolio pop. 
+<img width="1055" height="766" alt="image" src="https://github.com/user-attachments/assets/ee8fa0b7-8848-4502-a637-4c7972a87a8b" />
+A website to display my portfolio. 
+While this is a older code, I am still happy with how it turned out and still holds up today.
+
