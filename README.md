@@ -1,20 +1,17 @@
 # Skeletoninbeanie.github.io
 Portfolio 
-## Project 1 
-<img width="1307" height="461" alt="Screenshot 2025-12-07 131252" src="https://github.com/user-attachments/assets/74fff3cb-6dc2-4152-8402-7b4b7f8538b3" />
+## Adventure Game, Tea for Mama
+<img width="1307" height="461" alt="Screenshot 2025-12-07 131252" src="<img width="1103" height="287" alt="Screenshot 2026-12-11 205427" src="https://github.com/user-attachments/assets/53db30f5-7964-4f5d-98fe-05def907a304" />" />
+This was my main Adventure game project. It followed a little Ant named scout as she went on her adventure to help her mother feel better. It was very fun to learn how to make choices and have a diverse cast of characters. 
 
-This project demonstrates [How Ai is impacting 3D animation](file:///C:/Users/Kennedy/Downloads/How%20Ai%20is%20impacting%203D%20animation%20%20(1).html) Through the use of flow charts and facts. 
-For this project I really wanted it to feel both interactive, while also being educational. The biggest challange I had was making sure the writing was able to be understood. All the while trying to make sure it connected to other parts of the flow chart. I was able to do this by really focusing less on the essay aspect, but more on the coding. 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+##Codelumbia
+<img width="1899" height="1018" alt="image" src="https://github.com/user-attachments/assets/f436f2a0-1715-4607-a497-110df85bb32d" />
 
-## Character Creation
-This was one of my first ever time coding. I am very proud of how this turned out. I hope I can still improve from here. 
-![annotated-Kennedy20character201 png](https://github.com/user-attachments/assets/b66b86b9-0eb0-4b29-a0ca-d918d4259f7d)
-I really struggled with the "scar", or the triangle. I really wanted to figure out a specific style and location for it. After some trial and error I was able to get it in the spot I wanted. I was very proud. 
 
-## Flow Chart 
-This is a flow chart about the choices one makes on the way from Union station 
-<img width="1582" height="867" alt="Screenshot 2025-12-07 142622" src="https://github.com/user-attachments/assets/595475d6-98b4-4bdd-b03c-a363830f3699" />
-What I struggled with was importing the images. I evntually was able to do it. The images really elevated the experience. 
+## Adopt a Fish
+<img width="1093" height="608" alt="image" src="https://github.com/user-attachments/assets/96908a77-63c9-4213-91ee-bbac02aa4e49" />
+
 
 ## Duck Game
 This is a iomage of the duck game I created! It turned out so cute. 
