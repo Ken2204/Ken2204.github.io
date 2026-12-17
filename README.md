@@ -1,11 +1,11 @@
 # Skeletoninbeanie.github.io
 Portfolio 
 ## Adventure Game, Tea for Mama
-<img width="1307" height="461" alt="Screenshot 2025-12-07 131252" src="<img width="1103" height="287" alt="Screenshot 2026-12-11 205427" src="https://github.com/user-attachments/assets/53db30f5-7964-4f5d-98fe-05def907a304" />" />
+<img width="1103" height="287" alt="Screenshot 2026-12-11 205427" src="https://github.com/user-attachments/assets/53db30f5-7964-4f5d-98fe-05def907a304" />"
 This was my main Adventure game project. It followed a little Ant named scout as she went on her adventure to help her mother feel better. It was very fun to learn how to make choices and have a diverse cast of characters. 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-##Codelumbia
+## Codelumbia
 <img width="1899" height="1018" alt="image" src="https://github.com/user-attachments/assets/f436f2a0-1715-4607-a497-110df85bb32d" />
 Codelumbia was a class-built game where all members of the class pitched ideas and made a adventure game. 
 While this was a class game, I am still very proud of what I did with this project. This was my first big time coding in C#, and I was very proud. I have come along way this semester. 
